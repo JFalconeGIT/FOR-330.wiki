@@ -27,9 +27,3 @@ Module options are more along the lines of Eric Zimmerman tools. These tools can
 For the image above you can just click continue. 
 
 A command prompt will open and run everything on its own, just wait until the process is complete. 
-
-
-
-LNK and Jump list files:
-
-
